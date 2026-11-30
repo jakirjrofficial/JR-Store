@@ -1,0 +1,37 @@
+name: Refresh JR Store
+on:
+  release:
+    types: [published, edited, deleted, released, prereleased]
+  push:
+    branches: [main]
+    paths: ['catalog/**', 'media/**', '.github/workflows/refresh-store.yml']
+  workflow_dispatch:
+  # Catch asset-only edits which may not emit a release event.
+  # Public scheduled workflows may be disabled by GitHub after inactivity.
+  schedule:
+    - cron: '23 */6 * * *'
+permissions:
+  contents: read
+concurrency:
+  group: refresh-jr-store
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: Request a Cloudflare Pages build
+        env:
+          DEPLOY_HOOK: ${{ secrets.CLOUDFLARE_DEPLOY_HOOK }}
+        run: |
+          set -eu
+          if [ -z "$DEPLOY_HOOK" ]; then
+            echo 'Configure the CLOUDFLARE_DEPLOY_HOOK repository secret first.'
+            exit 1
+          fi
+          case "$DEPLOY_HOOK" in
+            https://api.cloudflare.com/client/v4/pages/webhooks/deploy_hooks/*) ;;
+            *) echo 'Unexpected deploy-hook host or path.'; exit 1 ;;
+          esac
+          # Do not echo the hook or enable shell tracing; it is a bearer secret.
+          curl --fail --silent --show-error --max-time 45 --request POST "$DEPLOY_HOOK" --output /dev/null

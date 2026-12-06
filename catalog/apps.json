@@ -12,8 +12,8 @@
         "en": "Live internet speed in your status bar, plus a simple view of your mobile data and Wi-Fi usage."
       },
       "description": {
-        "bn": "JR Net Meter আপনার ফোনের স্ট্যাটাস বারে প্রতি সেকেন্ডে ইন্টারনেট স্পিড দেখায়। নোটিফিকেশনে ডাউনলোড আর আপলোড আলাদা করে দেখা যায়।\n\nআজ, এই মাস আর শেষ ৭ দিনে কত মোবাইল ডেটা ও Wi-Fi খরচ হলো, এক নজরে দেখুন। ডেটা প্যাকেজের সীমা আর মেয়াদ দিলে প্যাকেজ প্রায় শেষ হলে অ্যাপ আগেই জানাবে।\n\nঅ্যাপটা ছোট আর হালকা। স্ক্রিন বন্ধ থাকলে মাপা থামিয়ে ব্যাটারি বাঁচায়, আর ইন্টারনেট না থাকলে নিজে থেকে লুকিয়ে যায়।\n\nগোপনীয়তা: কোনো বিজ্ঞাপন বা ট্র্যাকিং নেই। ইন্টারনেট শুধু দিনে একবার নতুন সংস্করণ খোঁজার জন্য, কোনো তথ্য পাঠায় না। ডেটা খরচের হিসাব শুধু আপনার ফোনেই থাকে।",
-        "en": "JR Net Meter shows your internet speed in the status bar, updated every second. The notification shows download and upload separately.\n\nSee how much mobile data and Wi-Fi you used today, this month and over the last 7 days. Set your data plan limit and period, and the app warns you before the plan runs out.\n\nThe app is small and light. It pauses measuring while the screen is off to save battery, and hides itself automatically when there is no internet.\n\nPrivacy: no ads and no tracking. Internet is used only to check for a new version once a day, and no data is sent. Your usage history stays on your phone."
+        "bn": "JR Net Meter আপনার ফোনের স্ট্যাটাস বারে প্রতি সেকেন্ডে ইন্টারনেট স্পিড দেখায়। নোটিফিকেশনে ডাউনলোড আর আপলোড আলাদা করে দেখা যায়।\n\nআজ, এই মাস আর শেষ ৭ বা ৩০ দিনে কত মোবাইল ডেটা ও Wi-Fi খরচ হলো, এক নজরে দেখুন। কোন অ্যাপ সবচেয়ে বেশি ডেটা খাচ্ছে, তাও দেখা যায়। ডেটা প্যাকেজের সীমা আর মেয়াদ দিলে প্যাকেজ প্রায় শেষ হলে অ্যাপ আগেই জানাবে।\n\nঅ্যাপটা ছোট আর হালকা। স্ক্রিন বন্ধ থাকলে মাপা থামিয়ে ব্যাটারি বাঁচায়, আর ইন্টারনেট না থাকলে নিজে থেকে লুকিয়ে যায়।\n\nগোপনীয়তা: কোনো বিজ্ঞাপন বা ট্র্যাকিং নেই। ইন্টারনেট শুধু নতুন সংস্করণ খোঁজার জন্য (খুব ছোট একটা ফাইল পড়ে), কোনো তথ্য পাঠায় না। ডেটা খরচের হিসাব শুধু আপনার ফোনেই থাকে।",
+        "en": "JR Net Meter shows your internet speed in the status bar, updated every second. The notification shows download and upload separately.\n\nSee how much mobile data and Wi-Fi you used today, this month and over the last 7 or 30 days, and which apps use the most. Set your data plan limit and period, and the app warns you before the plan runs out.\n\nThe app is small and light. It pauses measuring while the screen is off to save battery, and hides itself automatically when there is no internet.\n\nPrivacy: no ads and no tracking. Internet is used only to check for a new version (by reading one tiny file), and no data is sent. Your usage history stays on your phone."
       },
       "status": "published",
       "category": "utilities",
@@ -34,8 +34,12 @@
           "en": "Bytes (MB/s) or Bits (Mb/s)"
         },
         {
-          "bn": "আজ, এই মাস আর শেষ ৭ দিনের ডেটা খরচ (মোবাইল আর Wi-Fi আলাদা)",
-          "en": "Data usage for today, this month and the last 7 days (mobile and Wi-Fi separately)"
+          "bn": "আজ, এই মাস আর শেষ ৭ বা ৩০ দিনের ডেটা খরচ (মোবাইল আর Wi-Fi আলাদা)",
+          "en": "Data usage for today, this month and the last 7 or 30 days (mobile and Wi-Fi separately)"
+        },
+        {
+          "bn": "কোন অ্যাপ কত ডেটা খরচ করল, তার তালিকা",
+          "en": "See which apps use the most data"
         },
         {
           "bn": "ডেটা প্যাকেজের সীমা আর প্যাকেজ শেষ হওয়ার আগে সতর্কবার্তা",

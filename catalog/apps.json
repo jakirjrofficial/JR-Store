@@ -102,6 +102,107 @@
       "assets": {
         "android": "JR-Net-Meter.apk"
       }
+    },
+    {
+      "id": "jr-net-meter-windows",
+      "name": {
+        "bn": "JR Net Meter: Windows",
+        "en": "JR Net Meter for Windows"
+      },
+      "summary": {
+        "bn": "টাস্কবারে ঘড়ির পাশে লাইভ ইন্টারনেট স্পিড, আর আজ ও এই মাসের ডেটা খরচের সহজ হিসাব।",
+        "en": "Live internet speed next to the taskbar clock, plus a simple view of today's and this month's data usage."
+      },
+      "description": {
+        "bn": "JR Net Meter আপনার কম্পিউটারের টাস্কবারে, ঘড়ির পাশে, প্রতি সেকেন্ডে ইন্টারনেট স্পিড দেখায়। আইকনে ক্লিক করলে মোট স্পিড, ডাউনলোড, আপলোড আর শেষ ৬০ সেকেন্ডের গ্রাফ দেখা যায়।\n\nআজ আর এই মাসে কত ডেটা খরচ হলো, আর শেষ ৩০ দিনের চার্ট এক নজরে দেখুন। মাসিক ডেটা প্ল্যান দিলে ৮০% আর ১০০% খরচ হলে অ্যাপ জানাবে। চাইলে স্ক্রিনের যেকোনো জায়গায় একটা ছোট ভাসমান মিটারও রাখা যায়।\n\nইনস্টল করতে হয় না: একটাই ছোট ফাইল, ডাবল-ক্লিক করলেই চলে। অ্যাডমিন অনুমতি লাগে না। Windows চালু হলে নিজে থেকে চালু হয় (মেনু থেকে বন্ধ করা যায়)।\n\nপ্রথমবার চালালে Windows \"Windows protected your PC\" দেখাতে পারে, কারণ অ্যাপটা নতুন। তখন \"More info\" চেপে \"Run anyway\" চাপুন।\n\nমুছে ফেলতে: আইকনে ডান-ক্লিক করে \"সব ডেটা মুছে বন্ধ করুন\" চাপুন, তারপর ফাইলটা মুছে দিন।\n\nগোপনীয়তা: কোনো বিজ্ঞাপন বা ট্র্যাকিং নেই। ইন্টারনেট শুধু নতুন সংস্করণ খোঁজার জন্য (খুব ছোট একটা ফাইল পড়ে), কোনো তথ্য পাঠায় না। ডেটা খরচের হিসাব শুধু আপনার কম্পিউটারেই থাকে।",
+        "en": "JR Net Meter shows your internet speed on the taskbar, right next to the clock, updated every second. Click the icon to see the total speed, download, upload and a graph of the last 60 seconds.\n\nSee how much data you used today and this month, with a chart of the last 30 days. Set a monthly data plan and the app tells you at 80% and 100%. You can also keep a small floating meter anywhere on the screen.\n\nNo installation: it is one small file, just double-click it. No admin rights needed. It starts with Windows (you can turn this off in the menu).\n\nThe first time you run it, Windows may show \"Windows protected your PC\" because the app is new. Click \"More info\", then \"Run anyway\".\n\nTo remove it: right-click the icon, choose \"Remove all data & exit\", then delete the file.\n\nPrivacy: no ads and no tracking. Internet is used only to check for a new version (by reading one tiny file), and no data is sent. Your usage history stays on your computer."
+      },
+      "status": "published",
+      "category": "utilities",
+      "platforms": [
+        "windows"
+      ],
+      "features": [
+        {
+          "bn": "টাস্কবারে ঘড়ির পাশে প্রতি সেকেন্ডে লাইভ স্পিড",
+          "en": "Live speed next to the taskbar clock, every second"
+        },
+        {
+          "bn": "ক্লিক করলে মোট স্পিড, ডাউনলোড, আপলোড আর ৬০ সেকেন্ডের গ্রাফ",
+          "en": "Click for total speed, download, upload and a 60-second graph"
+        },
+        {
+          "bn": "আজ আর এই মাসের ডেটা খরচ, সাথে শেষ ৩০ দিনের চার্ট",
+          "en": "Data used today and this month, with a 30-day chart"
+        },
+        {
+          "bn": "মাসিক ডেটা প্ল্যান: ৮০% আর ১০০% খরচ হলে সতর্কবার্তা",
+          "en": "Monthly data plan with alerts at 80% and 100%"
+        },
+        {
+          "bn": "চাইলে স্ক্রিনে একটা ছোট ভাসমান মিটার",
+          "en": "Optional small floating meter you can drag anywhere"
+        },
+        {
+          "bn": "একক Bytes (MB/s) অথবা Bits (Mb/s)",
+          "en": "Bytes (MB/s) or Bits (Mb/s)"
+        },
+        {
+          "bn": "Windows চালু হলে নিজে থেকে চালু হয় (বন্ধ করা যায়)",
+          "en": "Starts with Windows (can be turned off)"
+        },
+        {
+          "bn": "নতুন সংস্করণ এলে নিজে থেকে জানায়",
+          "en": "Tells you when a new version is out"
+        },
+        {
+          "bn": "বাংলা আর ইংরেজি (Windows-এর ভাষা অনুযায়ী)",
+          "en": "Bengali and English (follows your Windows language)"
+        },
+        {
+          "bn": "একটাই ছোট ফাইল: ইনস্টল বা অ্যাডমিন অনুমতি লাগে না",
+          "en": "One small file: no installation, no admin rights"
+        }
+      ],
+      "requirements": {
+        "bn": "Windows 10 বা 11 (64-bit)। ইনস্টল বা অ্যাডমিন অনুমতি লাগে না।",
+        "en": "Windows 10 or 11 (64-bit). No installation or admin rights needed."
+      },
+      "icon": "https://raw.githubusercontent.com/jakirjrofficial/JR-Store/main/media/jr-net-meter-windows/icon.png",
+      "screenshots": [
+        {
+          "url": "https://raw.githubusercontent.com/jakirjrofficial/JR-Store/main/media/jr-net-meter-windows/screenshot-1.png",
+          "alt": {
+            "bn": "লাইভ: মোট স্পিড, ডাউনলোড, আপলোড আর শেষ ৬০ সেকেন্ডের গ্রাফ",
+            "en": "Live: total speed, download, upload and the last 60 seconds graph"
+          }
+        },
+        {
+          "url": "https://raw.githubusercontent.com/jakirjrofficial/JR-Store/main/media/jr-net-meter-windows/screenshot-2.png",
+          "alt": {
+            "bn": "ব্যবহার: আজ, এই মাস আর শেষ ৩০ দিনের ডেটা খরচ",
+            "en": "Usage: data used today, this month and over the last 30 days"
+          }
+        },
+        {
+          "url": "https://raw.githubusercontent.com/jakirjrofficial/JR-Store/main/media/jr-net-meter-windows/screenshot-3.png",
+          "alt": {
+            "bn": "সম্পর্কে: সংস্করণ, JR Store আর আপডেট দেখার বোতাম",
+            "en": "About: version, JR Store and the update check button"
+          }
+        },
+        {
+          "url": "https://raw.githubusercontent.com/jakirjrofficial/JR-Store/main/media/jr-net-meter-windows/screenshot-4.png",
+          "alt": {
+            "bn": "টাস্কবারে ঘড়ির পাশে স্পিড, আর ডান-ক্লিকের মেনু",
+            "en": "Speed next to the taskbar clock, and the right-click menu"
+          }
+        }
+      ],
+      "links": {},
+      "assets": {
+        "windows": "JR-Net-Meter-Windows.exe"
+      }
     }
   ]
 }

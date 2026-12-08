@@ -128,6 +128,10 @@
           "en": "Live speed next to the taskbar clock, every second"
         },
         {
+          "bn": "ঘড়ির পাশের স্পিডের রং বেছে নিন: ৭টা রং",
+          "en": "Choose the color of the speed next to the clock: 7 colors"
+        },
+        {
           "bn": "ক্লিক করলে মোট স্পিড, ডাউনলোড, আপলোড আর ৬০ সেকেন্ডের গ্রাফ",
           "en": "Click for total speed, download, upload and a 60-second graph"
         },

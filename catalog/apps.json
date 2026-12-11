@@ -207,6 +207,73 @@
       "assets": {
         "windows": "JR-Net-Meter-Windows.exe"
       }
+    },
+    {
+      "id": "jr-cloud",
+      "name": {
+        "bn": "JR Cloud: নিজের ক্লাউড",
+        "en": "JR Cloud: Your own cloud"
+      },
+      "summary": {
+        "bn": "আপনার Telegram-এর Saved Messages-কে গোছানো ব্যক্তিগত ক্লাউড বানিয়ে দেয়। ছবি, ভিডিও, গান আর যেকোনো ফাইল এক জায়গায়।",
+        "en": "Turns your Telegram Saved Messages into a tidy personal cloud. Photos, videos, music and any file in one place."
+      },
+      "description": {
+        "bn": "JR Cloud আপনার নিজের Telegram অ্যাকাউন্টের Saved Messages-এ রাখা ফাইলগুলো সুন্দর করে গুছিয়ে দেখায়। ছবি আর ভিডিও তারিখ অনুযায়ী গ্যালারিতে, অন্য ফাইল ফোল্ডারে। খোঁজা, সাজানো আর প্রিয় তালিকাও আছে।\n\nযেকোনো ধরনের ফাইল আপলোড করুন, দরকার হলে আসল মানে নামিয়ে নিন বা শেয়ার করুন। ফোনের কোনো ফোল্ডার নিজে থেকে ব্যাকআপ রাখার ব্যবস্থাও আছে।\n\nগোপনীয়তা: কোনো বিজ্ঞাপন বা ট্র্যাকিং নেই। ফাইল সরাসরি আপনার Telegram অ্যাকাউন্টে যায়, আমাদের কোনো সার্ভার নেই। আপনি না চাইলে অ্যাপ পেছনে কিছু নামায় না।\n\nএটা Telegram-এর অফিসিয়াল অ্যাপ নয়।",
+        "en": "JR Cloud neatly organises the files in your own Telegram account's Saved Messages. Photos and videos appear in a gallery by date, other files in folders. Search, sorting and favourites are included.\n\nUpload any kind of file, and download or share the original whenever you need it. You can also back up chosen phone folders automatically.\n\nPrivacy: no ads and no tracking. Files go straight to your Telegram account; we have no server. The app downloads nothing in the background unless you ask.\n\nThis is not an official Telegram app."
+      },
+      "status": "coming-soon",
+      "category": "productivity",
+      "platforms": [
+        "android"
+      ],
+      "features": [
+        {
+          "bn": "Telegram-এর Saved Messages-ই আপনার ক্লাউড, কোনো বাড়তি সার্ভার নেই",
+          "en": "Your Telegram Saved Messages is the cloud, no extra server"
+        },
+        {
+          "bn": "তারিখ অনুযায়ী ছবি আর ভিডিওর গ্যালারি",
+          "en": "Photo and video gallery by date"
+        },
+        {
+          "bn": "ফোল্ডার, প্রিয় তালিকা, খোঁজা আর সাজানো",
+          "en": "Folders, favourites, search and sorting"
+        },
+        {
+          "bn": "যেকোনো ফাইল আপলোড (প্রতিটা ২ GB পর্যন্ত)",
+          "en": "Upload any file (up to 2 GB each)"
+        },
+        {
+          "bn": "ছবি জুম আর সোয়াইপ, ভিডিও আর গান চালানো",
+          "en": "Zoom and swipe photos, play videos and music"
+        },
+        {
+          "bn": "ফোনের ফোল্ডার নিজে থেকে ব্যাকআপ",
+          "en": "Automatic backup of chosen phone folders"
+        },
+        {
+          "bn": "একই ফাইল দুবার থাকলে খুঁজে বের করা",
+          "en": "Find duplicate files"
+        },
+        {
+          "bn": "লাইট আর ডার্ক থিম",
+          "en": "Light and dark themes"
+        },
+        {
+          "bn": "বিজ্ঞাপন নেই, ট্র্যাকিং নেই, পেছনে ডেটা খরচ নেই",
+          "en": "No ads, no tracking, no background data use"
+        }
+      ],
+      "requirements": {
+        "bn": "Android 7.0 বা তার নতুন সংস্করণ, আর একটা Telegram অ্যাকাউন্ট।",
+        "en": "Android 7.0 or newer and a Telegram account."
+      },
+      "screenshots": [],
+      "links": {},
+      "assets": {
+        "android": "JR-Cloud.apk"
+      }
     }
   ]
 }

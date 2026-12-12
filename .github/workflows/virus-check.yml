@@ -1,0 +1,36 @@
+name: Virus check (ভাইরাস পরীক্ষা)
+# Every new release is checked by VirusTotal (about 70 antivirus engines). The real result goes into the
+# release notes and the website shows it next to the Download button. Needs the VT_API_KEY secret
+# (free VirusTotal account → API key). Run it by hand for an older release: Actions → this workflow → Run → tag.
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: 'Release tag, for example jr-net-meter/v1.8.0'
+        required: true
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: virus-check
+  cancel-in-progress: false
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: .github/scripts
+      - name: Check the files with VirusTotal
+        env:
+          VT_API_KEY: ${{ secrets.VT_API_KEY }}
+          GITHUB_TOKEN: ${{ github.token }}
+          TAG: ${{ github.event.release.tag_name || inputs.tag }}
+        run: python3 .github/scripts/virus_check.py
+      - name: Rebuild the website so it shows the result
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run refresh-store.yml --repo "$GITHUB_REPOSITORY" --ref main

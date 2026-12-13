@@ -101,7 +101,8 @@
       "links": {},
       "assets": {
         "android": "JR-Net-Meter.apk"
-      }
+      },
+      "installs": 500
     },
     {
       "id": "jr-net-meter-windows",

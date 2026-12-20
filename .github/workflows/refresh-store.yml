@@ -23,6 +23,7 @@ jobs:
       - name: Request a Cloudflare Pages build
         env:
           DEPLOY_HOOK: ${{ secrets.CLOUDFLARE_DEPLOY_HOOK }}
+          DEPLOY_HOOK2: ${{ secrets.CLOUDFLARE_DEPLOY_HOOK_SWIZZ }}
         run: |
           set -eu
           if [ -z "$DEPLOY_HOOK" ]; then
@@ -35,3 +36,11 @@ jobs:
           esac
           # Do not echo the hook or enable shell tracing; it is a bearer secret.
           curl --fail --silent --show-error --max-time 45 --request POST "$DEPLOY_HOOK" --output /dev/null
+          # Second subdomain (swizzstore.pages.dev): optional until the owner adds the secret.
+          if [ -n "$DEPLOY_HOOK2" ]; then
+            case "$DEPLOY_HOOK2" in
+              https://api.cloudflare.com/client/v4/pages/webhooks/deploy_hooks/*) ;;
+              *) echo 'Unexpected deploy-hook-2 host or path.'; exit 1 ;;
+            esac
+            curl --fail --silent --show-error --max-time 45 --request POST "$DEPLOY_HOOK2" --output /dev/null
+          fi

@@ -2,6 +2,9 @@
 
 > ⚡ START HERE — [`OWNER-LAWS.md`](./OWNER-LAWS.md) is binding and overrides everything below.
 
+
+> ⚡ START HERE — [`OWNER-LAWS.md`](./OWNER-LAWS.md) is binding and overrides everything below.
+
 # BINDING OPERATING LAWS — Swizz / JR (AGENTS.md master)
 
 Pre-installed by the owner (Jakir Jr.). Any AI agent or human working in any Swizz/JR repository

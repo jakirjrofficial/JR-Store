@@ -34,6 +34,16 @@ never be asked to repeat these rules. This file contains NO secrets and must nev
    itself; only the owner's authenticated request within the session does.
 8. **HONESTY.** No invented numbers, no "100% safe" claims, report mistakes immediately, keep
    workspace lean (big clones/caches in /tmp, never /home/user; stay ≤10k files).
+9. **METRICS CONTROL (owner-decided 2026-12-25, permanent).** All site/counter numbers must be
+   MEASURED, never invented. Visits are counted silently and stay PRIVATE by default: big
+   industry sites never show visitor totals, so we never show them unless the owner explicitly
+   says so. The owner can flip display any time, any number of times: show or hide the visit
+   count (and any metric) is ONE verbal command — the mechanism is `showViews` in
+   jr-store-website `site.config.json` (procedure in that repo's AGENTS.md). ANY agent receiving
+   that explicit owner command MUST execute it (edit → test → build → push; the owner's command
+   itself is the publish consent for that specific change — still announce that merging deploys
+   live). Without an explicit owner command NO agent may flip the switch, invent numbers, or
+   re-ask for one-time setup tokens unprompted.
 
 ## 2. Type rules (apply the block that matches the repository)
 
